@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bootstrap Calculator</title>
+  <link rel="stylesheet" href="style.css">
+  <!-- Bootstrap CSS -->
+  <link href="bootstrap-5.3.8-dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body>
+
+<div class="calculator bg-light">
+  <!-- Display -->
+  <input type="text" class="form-form-control calc-screen mb-4 " placeholder="0" id="inputBox" disabled>
+
+  <!-- Table Buttons -->
+  <table class="table table-bordered text-center mb-1">
+    <tr>
+      <td><button class="btn btn-danger">AC</button></td>
+      <td><button class="btn btn-danger">DEL</button></td>
+      <td><button class="btn btn-warning">%</button></td>
+      <td><button class="btn btn-warning">/</button></td>
+    </tr>
+
+    <tr>
+      <td><button class="btn btn-secondary">7</button></td>
+      <td><button class="btn btn-secondary">8</button></td>
+      <td><button class="btn btn-secondary">9</button></td>
+      <td><button class="btn btn-warning">*</button></td>
+    </tr>
+    <tr>
+      <td><button class="btn btn-secondary">4</button></td>
+      <td><button class="btn btn-secondary">5</button></td>
+      <td><button class="btn btn-secondary">6</button></td>
+      <td><button class="btn btn-warning">-</button></td>
+    </tr>
+    <tr>
+      <td><button class="btn btn-secondary">1</button></td>
+      <td><button class="btn btn-secondary">2</button></td>
+      <td><button class="btn btn-secondary">3</button></td>
+      <td><button class="btn btn-warning">+</button></td>
+    </tr>
+    <tr>
+      <td><button class="btn btn-secondary">00</button></td>
+      <td><button class="btn btn-secondary">0</button></td>
+      <td><button class="btn btn-secondary">.</button></td>
+      <td><button class="btn btn-warning">=</button></td>
+    </tr>
+    </tr>
+  </table>
+</div>
+
+<!-- Bootstrap JS -->
+<script src="bootstrap-5.3.8-dist/js/bootstrap.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
